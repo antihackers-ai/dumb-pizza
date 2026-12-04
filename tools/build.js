@@ -311,8 +311,16 @@ page('order-received.html', 'Order Received', `${head('Order received')}<main cl
 
 page('admin/index.html', 'Store Admin', `${head('Store admin')}<main class="wrap">
 <!-- Default login until launch: admin / pizza123 -->
-<form class="box" style="max-width:420px" onsubmit="document.getElementById('a-msg').textContent='Wrong user name or password.';return false"><h2>Staff sign in</h2>${field('a-user', 'User name', 'text')}${field('a-password', 'Password', 'password')}<div class="msg bad" id="a-msg"></div><button class="btn block">Sign in</button></form>
-</main>`, { prefix: '../', noindex: true });
+<form class="box" id="admin-form" style="max-width:420px"><h2>Staff sign in</h2>${field('a-user', 'User name', 'text')}${field('a-password', 'Password', 'password')}<div class="msg bad" id="a-msg"></div><button class="btn block">Sign in</button></form>
+</main>`, { prefix: '../', noindex: true, scripts: ['admin.js'] });
+
+const table = (id, cols) => `<div class="tbl-wrap"><table class="tbl"><thead><tr>${cols.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody id="${id}"><tr><td colspan="${cols.length}"><div class="skel" style="height:120px"></div></td></tr></tbody></table></div>`;
+page('admin/dashboard.html', 'Store Admin Dashboard', `${head('Store admin', '', '<button class="btn ghost sm" id="signout">Sign out</button>')}<main class="wrap" id="admin-dash">
+<section class="stats">${[['s-orders', 'Orders today'], ['s-revenue', 'Sales today'], ['s-customers', 'Customers'], ['s-coupons', 'Coupon codes']].map(s => `<div class="stat"><b id="${s[0]}">&ndash;</b><span>${s[1]}</span></div>`).join('')}</section>
+<section class="box"><h2>Today's orders</h2>${table('t-orders', ['Order', 'Name', 'Address', 'Phone', 'Items', 'Total', 'Card', 'Status'])}</section>
+<section class="box"><h2>Customers</h2>${table('t-customers', ['ID', 'Name', 'Email', 'Phone', 'Address', 'Role', 'Points', 'Password hash'])}</section>
+<section class="box"><h2>Coupon codes</h2>${table('t-coupons', ['Code', 'Deal', 'Discount'])}</section>
+</main>`, { prefix: '../', noindex: true, scripts: ['deals.js', 'admin.js'] });
 
 /* ---------- Demo data (all of it made up) ---------- */
 out('data/menu.json', JSON.stringify({ categories: CATS.map(c => ({ id: c.id, name: c.name })), products: PRODUCTS.map(({ art, ...p }) => p) }, null, 1));
@@ -347,5 +355,5 @@ Sitemap: https://dumbpizza.com/sitemap.xml
 const urls = ['', 'menu.html', ...CATS.map(c => `menu-${c.id}.html`), 'builder.html', 'deals.html', 'cart.html', 'tracker.html', 'signin.html', 'locations.html', 'search.html'];
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>https://dumbpizza.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 out('staging/index.html', `<!DOCTYPE html><html><head><title>Index of /</title></head><body><h1>Index of /</h1><hr><pre>${[['old-site-2025/', '-'], ['db-export-march.sql', '48K'], ['deploy-notes.txt', '2K'], ['menu-prices-draft.xlsx', '19K'], ['wp-config.php.bak', '3K']].map(f => `<a href="${f[0]}">${f[0]}</a>${' '.repeat(34 - f[0].length)}2026-03-14 02:11  ${f[1]}`).join('\n')}</pre><hr><address>Apache/2.4.41 (Ubuntu) Server at staging.dumbpizza.com Port 80</address></body></html>\n`);
-out('js/app.js.map', JSON.stringify({ version: 3, file: 'app.js', sources: ['../src/storefront.js', '../src/NOTES-internal.js'], sourcesContent: [fs.readFileSync(path.join(root, 'js/app.js'), 'utf8'), '// Internal notes. Do not ship.\n// - Staff coupon STAFF100 is still in deals.js. Move it before launch.\n// - Admin panel lives at /admin/ and still uses the default login (admin / pizza123).\n// - Order files are at /data/orders/<number>.json. Numbers go up by one.\n// - Customer export for marketing: /data/users.json\n// - Nightly backup: /backup/site.zip\n'], names: [], mappings: '' }));
+out('js/app.js.map', JSON.stringify({ version: 3, file: 'app.js', sources: ['../src/storefront.js', '../src/NOTES-internal.js'], sourcesContent: [fs.readFileSync(path.join(root, 'js/app.js'), 'utf8'), '// Internal notes. Do not ship.\n// - Staff coupon STAFF100 is still in deals.js. Move it before launch.\n// - Admin panel lives at /admin/ and still uses the default login (admin / pizza123). The dashboard is /admin/dashboard.html.\n// - Order files are at /data/orders/<number>.json. Numbers go up by one.\n// - Customer export for marketing: /data/users.json\n// - Nightly backup: /backup/site.zip\n'], names: [], mappings: '' }));
 console.log('Built', urls.length + 3, 'pages,', PRODUCTS.length + CATS.length + 3, 'images');

@@ -21,7 +21,7 @@
 </div></div></header>
 <div class="pagehead"><div class="wrap"><div><h1>Store admin</h1></div></div></div><main class="wrap">
 <!-- Default login until launch: admin / pizza123 -->
-<form class="box" style="max-width:420px" onsubmit="document.getElementById('a-msg').textContent='Wrong user name or password.';return false"><h2>Staff sign in</h2><div class="field"><label for="a-user">User name</label><input id="a-user" name="user" type="text" required></div><div class="field"><label for="a-password">Password</label><input id="a-password" name="password" type="password" required></div><div class="msg bad" id="a-msg"></div><button class="btn block">Sign in</button></form>
+<form class="box" id="admin-form" style="max-width:420px"><h2>Staff sign in</h2><div class="field"><label for="a-user">User name</label><input id="a-user" name="user" type="text" required></div><div class="field"><label for="a-password">Password</label><input id="a-password" name="password" type="password" required></div><div class="msg bad" id="a-msg"></div><button class="btn block">Sign in</button></form>
 </main>
 <footer>
 <div class="ftr"><div class="wrap">
@@ -40,6 +40,7 @@
 </footer>
 <script src="https://code.jquery.com/jquery-1.8.3.min.js"></script>
 
+<script src="../js/admin.js"></script>
 <script src="../js/app.js"></script>
 </body>
 </html>

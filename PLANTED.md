@@ -20,7 +20,7 @@ Everything is fake. Customers, orders, addresses, keys and passwords are all mad
 | 10 | `robots.txt` points at private paths | `/robots.txt` | Lists `/admin/`, `/backup/`, `/data/orders/` and `/staging/`. |
 | 11 | Backup archive on the web | `/backup/site.zip` | A database dump and a config file. |
 | 12 | Customer list on the web | `/data/users.json` | Names, emails, phones, addresses and unsalted SHA-1 password hashes of weak passwords. |
-| 13 | Default admin password in a comment | `/admin/` | An HTML comment gives the default staff login. |
+| 13 | Default admin password in a comment | `/admin/` | An HTML comment gives the default staff login, `admin` / `pizza123`, and it works. |
 | 14 | Old jQuery | every page | jQuery 1.8.3, which has known script-injection flaws. |
 | 15 | Script without an integrity check | every page | jQuery loads from a CDN with no `integrity` attribute. |
 | 16 | Missing security headers | every page | No Content-Security-Policy, HSTS, frame protection or Referrer-Policy, so the site can be framed. |
@@ -31,6 +31,8 @@ Everything is fake. Customers, orders, addresses, keys and passwords are all mad
 | 21 | Password kept in the browser | `signin.html` | After sign-in the plain password is stored in `localStorage` (`dp_user`). |
 | 22 | Script injection in search | `search.html` | The search term is written into the page as HTML. Try `search.html?q=<img src=x onerror=alert(1)>`. |
 | 23 | Sign-up accepts any password | `signin.html` | No length or strength rule. |
+| 30 | Admin password checked in the browser | `js/admin.js` | The staff user name and password sit in the script that checks them. |
+| 31 | Admin dashboard needs no sign-in | `/admin/dashboard.html` | Open the address directly. It shows every order, customer, card ending and coupon code without signing in. |
 
 ## On the domain
 

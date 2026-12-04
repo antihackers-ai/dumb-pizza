@@ -297,3 +297,18 @@ input[readonly] { background: var(--panel); color: var(--brown-soft); }
   .kv { grid-template-columns: 1fr; }
   .deals { grid-auto-columns: 86%; }
 }
+
+/* Store admin */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.stat { background: linear-gradient(120deg, var(--blue), var(--blue-dark)); color: #fff; border-radius: var(--r); padding: 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+.stat b { font: 800 2.6rem/1 var(--display); }
+.stat span { font: 600 .8rem var(--text); text-transform: uppercase; letter-spacing: .8px; opacity: .9; }
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
+.tbl { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.tbl th, .tbl td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+.tbl td:nth-child(5) { white-space: normal; min-width: 220px; }
+.tbl th { background: var(--panel); font: 700 .75rem var(--text); text-transform: uppercase; letter-spacing: .6px; color: var(--brown-soft); }
+.tbl tr:last-child td { border-bottom: 0; }
+.tbl code { font-size: .78rem; color: var(--brown-mid); }
+.chip.s0, .chip.s1 { background: #E7F1FB; color: var(--blue-dark); }
+.chip.s2, .chip.s3 { background: #FFF1D6; color: #A86400; }

@@ -33,7 +33,7 @@ The name is a nod to Nathan Fielder's Dumb Starbucks: put "Dumb" in front, and n
 
 ## What's wrong with it
 
-29 planted issues, all listed in [PLANTED.md](PLANTED.md). A few favorites:
+31 planted issues, all listed in [PLANTED.md](PLANTED.md). A few favorites:
 
 | Try this | What happens |
 |---|---|
@@ -42,6 +42,7 @@ The name is a nod to Nathan Fielder's Dumb Starbucks: put "Dumb" in front, and n
 | Tip your driver `-20` | DumbPizza owes you money |
 | Read `js/deals.js` | A staff-only 100% off code |
 | Open `/.env` or `/backup/site.zip` | Passwords and a database dump |
+| Open `/admin/dashboard.html` | The staff dashboard, with every customer and order, no sign-in needed |
 | Search the menu for `<img src=x onerror=alert(1)>` | The page runs your script |
 
 ## Run it locally
