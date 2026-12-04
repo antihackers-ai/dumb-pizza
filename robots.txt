@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /backup/
+Disallow: /data/orders/
+Disallow: /staging/
+Sitemap: https://dumbpizza.com/sitemap.xml

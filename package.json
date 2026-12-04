@@ -1,0 +1,16 @@
+{
+  "name": "dumb-pizza",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DumbPizza: an insecure-on-purpose pizza ordering site for security scanner demos.",
+  "scripts": {
+    "build": "node tools/build.js",
+    "start": "node tools/serve.js"
+  },
+  "dependencies": {
+    "jquery": "1.8.3",
+    "lodash": "4.17.4",
+    "minimist": "0.0.8",
+    "node-fetch": "2.6.0"
+  }
+}

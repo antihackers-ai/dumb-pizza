@@ -1,0 +1,290 @@
+{
+ "categories": [
+  {
+   "id": "specialty",
+   "name": "Specialty Pizzas"
+  },
+  {
+   "id": "breads",
+   "name": "Breads"
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken"
+  },
+  {
+   "id": "pastas",
+   "name": "Oven-Baked Pastas"
+  },
+  {
+   "id": "sandwiches",
+   "name": "Oven-Baked Sandwiches"
+  },
+  {
+   "id": "salads",
+   "name": "Salads"
+  },
+  {
+   "id": "desserts",
+   "name": "Desserts"
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks"
+  },
+  {
+   "id": "extras",
+   "name": "Extras"
+  }
+ ],
+ "products": [
+  {
+   "id": "sweet-heat-honey",
+   "cat": "specialty",
+   "name": "Sweet Heat Honey",
+   "price": 17.99,
+   "desc": "Pepperoni, jalapeños, pineapple and bacon with a hot honey drizzle.",
+   "isNew": true
+  },
+  {
+   "id": "meat-pile",
+   "cat": "specialty",
+   "name": "The Meat Pile",
+   "price": 17.99,
+   "desc": "Pepperoni, Italian sausage and bacon under a blanket of mozzarella.",
+   "isNew": false
+  },
+  {
+   "id": "the-works",
+   "cat": "specialty",
+   "name": "The Works",
+   "price": 18.99,
+   "desc": "Pepperoni, sausage, mushrooms, green peppers, onions and black olives.",
+   "isNew": false
+  },
+  {
+   "id": "veggie-heap",
+   "cat": "specialty",
+   "name": "Veggie Heap",
+   "price": 16.99,
+   "desc": "Mushrooms, green peppers, onions, black olives and tomatoes.",
+   "isNew": false
+  },
+  {
+   "id": "backyard-bbq-chicken",
+   "cat": "specialty",
+   "name": "Backyard BBQ Chicken",
+   "price": 17.99,
+   "desc": "Grilled chicken, onions and bacon with a smoky BBQ swirl.",
+   "isNew": false
+  },
+  {
+   "id": "ranch-hand",
+   "cat": "specialty",
+   "name": "The Ranch Hand",
+   "price": 17.99,
+   "desc": "Grilled chicken, bacon and tomatoes with a creamy ranch swirl.",
+   "isNew": false
+  },
+  {
+   "id": "aloha-controversy",
+   "cat": "specialty",
+   "name": "Aloha Controversy",
+   "price": 16.99,
+   "desc": "Pineapple, bacon and jalapeños. You know where you stand.",
+   "isNew": false
+  },
+  {
+   "id": "plain-jane-margherita",
+   "cat": "specialty",
+   "name": "Plain Jane Margherita",
+   "price": 14.99,
+   "desc": "Sliced tomatoes, fresh basil and extra mozzarella.",
+   "isNew": false
+  },
+  {
+   "id": "garlic-knots",
+   "cat": "breads",
+   "name": "Garlic Knots",
+   "price": 6.99,
+   "desc": "Eight knots brushed with garlic butter and parsley.",
+   "isNew": false
+  },
+  {
+   "id": "stuffed-cheesy-bread",
+   "cat": "breads",
+   "name": "Stuffed Cheesy Bread",
+   "price": 7.99,
+   "desc": "Oven-baked bread stuffed with mozzarella and cheddar.",
+   "isNew": false
+  },
+  {
+   "id": "parmesan-bites",
+   "cat": "breads",
+   "name": "Parmesan Bites",
+   "price": 6.49,
+   "desc": "Sixteen bite-size pieces rolled in parmesan and herbs.",
+   "isNew": false
+  },
+  {
+   "id": "boneless-bites",
+   "cat": "chicken",
+   "name": "Boneless Bites",
+   "price": 8.99,
+   "desc": "Crispy all-white-meat chicken with a dipping cup.",
+   "isNew": false
+  },
+  {
+   "id": "hot-buffalo-wings",
+   "cat": "chicken",
+   "name": "Hot Buffalo Wings",
+   "price": 9.99,
+   "desc": "Oven-roasted wings tossed in classic hot sauce.",
+   "isNew": false
+  },
+  {
+   "id": "honey-bbq-wings",
+   "cat": "chicken",
+   "name": "Honey BBQ Wings",
+   "price": 9.99,
+   "desc": "Oven-roasted wings glazed in sweet, smoky BBQ.",
+   "isNew": false
+  },
+  {
+   "id": "chicken-alfredo",
+   "cat": "pastas",
+   "name": "Chicken Alfredo",
+   "price": 8.99,
+   "desc": "Penne and grilled chicken baked in creamy alfredo.",
+   "isNew": false
+  },
+  {
+   "id": "baked-marinara",
+   "cat": "pastas",
+   "name": "Baked Marinara",
+   "price": 7.99,
+   "desc": "Penne baked in tomato sauce under melted cheese.",
+   "isNew": false
+  },
+  {
+   "id": "three-cheese-mac",
+   "cat": "pastas",
+   "name": "Three-Cheese Mac",
+   "price": 8.49,
+   "desc": "Cheddar, mozzarella and parmesan, baked until golden.",
+   "isNew": false
+  },
+  {
+   "id": "cheesesteak-sub",
+   "cat": "sandwiches",
+   "name": "Cheesesteak Sub",
+   "price": 8.99,
+   "desc": "Steak, onions, peppers and provolone on toasted bread.",
+   "isNew": false
+  },
+  {
+   "id": "italian-stack",
+   "cat": "sandwiches",
+   "name": "Italian Stack",
+   "price": 8.99,
+   "desc": "Pepperoni, salami, ham and banana peppers.",
+   "isNew": false
+  },
+  {
+   "id": "chicken-parm-sub",
+   "cat": "sandwiches",
+   "name": "Chicken Parm Sub",
+   "price": 8.99,
+   "desc": "Crispy chicken, marinara and melted mozzarella.",
+   "isNew": false
+  },
+  {
+   "id": "house-salad",
+   "cat": "salads",
+   "name": "House Salad",
+   "price": 6.99,
+   "desc": "Crisp greens, tomatoes and croutons.",
+   "isNew": false
+  },
+  {
+   "id": "chicken-caesar",
+   "cat": "salads",
+   "name": "Chicken Caesar",
+   "price": 7.99,
+   "desc": "Romaine, grilled chicken, parmesan and croutons.",
+   "isNew": false
+  },
+  {
+   "id": "molten-lava-cakes",
+   "cat": "desserts",
+   "name": "Molten Lava Cakes",
+   "price": 7.49,
+   "desc": "Three warm chocolate cakes with gooey centers.",
+   "isNew": true
+  },
+  {
+   "id": "cinnamon-twists",
+   "cat": "desserts",
+   "name": "Cinnamon Twists",
+   "price": 6.49,
+   "desc": "Baked twists dusted in cinnamon sugar with icing.",
+   "isNew": false
+  },
+  {
+   "id": "brownie-squares",
+   "cat": "desserts",
+   "name": "Brownie Squares",
+   "price": 6.99,
+   "desc": "Five fudgy brownie squares, cut to share.",
+   "isNew": false
+  },
+  {
+   "id": "cola",
+   "cat": "drinks",
+   "name": "Cola (20 oz)",
+   "price": 2.99,
+   "desc": "Ice cold.",
+   "isNew": false
+  },
+  {
+   "id": "lemon-lime",
+   "cat": "drinks",
+   "name": "Lemon-Lime (20 oz)",
+   "price": 2.99,
+   "desc": "Ice cold.",
+   "isNew": false
+  },
+  {
+   "id": "bottled-water",
+   "cat": "drinks",
+   "name": "Bottled Water",
+   "price": 1.99,
+   "desc": "Still water.",
+   "isNew": false
+  },
+  {
+   "id": "ranch-dip",
+   "cat": "extras",
+   "name": "Ranch Dip",
+   "price": 0.99,
+   "desc": "For crusts, wings and everything else.",
+   "isNew": false
+  },
+  {
+   "id": "marinara-dip",
+   "cat": "extras",
+   "name": "Marinara Dip",
+   "price": 0.99,
+   "desc": "Classic tomato dipping sauce.",
+   "isNew": false
+  },
+  {
+   "id": "garlic-butter",
+   "cat": "extras",
+   "name": "Garlic Butter",
+   "price": 0.99,
+   "desc": "Melted garlic butter for dunking.",
+   "isNew": false
+  }
+ ]
+}

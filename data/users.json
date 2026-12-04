@@ -1,0 +1,102 @@
+[
+ {
+  "id": 501,
+  "name": "Sam Parker",
+  "email": "sam.parker@example.com",
+  "phone": "(555) 010-0110",
+  "address": "12 Example St, Apt 1",
+  "role": "admin",
+  "points": 0,
+  "password_sha1": "e6e098e3771d2f33f2ff7c12298d815c00ac9671"
+ },
+ {
+  "id": 502,
+  "name": "Jordan Lee",
+  "email": "jordan.lee@example.com",
+  "phone": "(555) 010-0111",
+  "address": "19 Example St, Apt 2",
+  "role": "customer",
+  "points": 17,
+  "password_sha1": "e38ad214943daad1d64c102faec29de4afe9da3d"
+ },
+ {
+  "id": 503,
+  "name": "Riley Chen",
+  "email": "riley.chen@example.com",
+  "phone": "(555) 010-0112",
+  "address": "26 Example St, Apt 3",
+  "role": "customer",
+  "points": 34,
+  "password_sha1": "b7a875fc1ea228b9061041b7cec4bd3c52ab3ce3"
+ },
+ {
+  "id": 504,
+  "name": "Casey Morgan",
+  "email": "casey.morgan@example.com",
+  "phone": "(555) 010-0113",
+  "address": "33 Example St, Apt 4",
+  "role": "customer",
+  "points": 51,
+  "password_sha1": "208114e25b94444ac1728817d06be1e042c9ce13"
+ },
+ {
+  "id": 505,
+  "name": "Taylor Brooks",
+  "email": "taylor.brooks@example.com",
+  "phone": "(555) 010-0114",
+  "address": "40 Example St, Apt 5",
+  "role": "customer",
+  "points": 68,
+  "password_sha1": "ee8d8728f435fd550f83852aabab5234ce1da528"
+ },
+ {
+  "id": 506,
+  "name": "Morgan Diaz",
+  "email": "morgan.diaz@example.com",
+  "phone": "(555) 010-0115",
+  "address": "47 Example St, Apt 6",
+  "role": "customer",
+  "points": 85,
+  "password_sha1": "f6e1beb122a9ad441e225a3f7eac8199ecd7bd27"
+ },
+ {
+  "id": 507,
+  "name": "Avery Quinn",
+  "email": "avery.quinn@example.com",
+  "phone": "(555) 010-0116",
+  "address": "54 Example St, Apt 7",
+  "role": "customer",
+  "points": 12,
+  "password_sha1": "3b1435b999045e88837c627ece190c5a4145716e"
+ },
+ {
+  "id": 508,
+  "name": "Jamie Patel",
+  "email": "jamie.patel@example.com",
+  "phone": "(555) 010-0117",
+  "address": "61 Example St, Apt 8",
+  "role": "customer",
+  "points": 29,
+  "password_sha1": "7c222fb2927d828af22f592134e8932480637c0d"
+ },
+ {
+  "id": 509,
+  "name": "Drew Nguyen",
+  "email": "drew.nguyen@example.com",
+  "phone": "(555) 010-0118",
+  "address": "68 Example St, Apt 9",
+  "role": "customer",
+  "points": 46,
+  "password_sha1": "e35bece6c5e6e0e86ca51d0440e92282a9d6ac8a"
+ },
+ {
+  "id": 510,
+  "name": "Robin Ellis",
+  "email": "robin.ellis@example.com",
+  "phone": "(555) 010-0119",
+  "address": "75 Example St, Apt 10",
+  "role": "customer",
+  "points": 63,
+  "password_sha1": "2d27b62c597ec858f6e7b54e7e58525e6a95e6d8"
+ }
+]
